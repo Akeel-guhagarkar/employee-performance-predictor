@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+xgboost
+shap
+python-multipart
+pydantic
+python-jose[cryptography]
+passlib[bcrypt]
+plotly
+joblib
